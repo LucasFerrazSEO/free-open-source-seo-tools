@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # free-open-source-seo-tools
 
@@ -41,6 +41,8 @@ whole. Each one covers one or a few tasks.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -380,6 +382,25 @@ Examples of tools considered and left out on that date: Yellow Lab Tools
 (no commit in the last 24 months), Greenflare (no commit in the last 24
 months), Schemarama (repository archived) and Crawl4AI (Apache 2.0 license
 with an added attribution clause, so not a plain OSI license).
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Ferramentas de SEO e o preço das melhores em 2026](https://lucasferraz.com/blog/melhores-ferramentas-de-seo/) (article on lucasferraz.com): SEO tools by function, what the free version covers and the entry price read on each official page.
+- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (glossary entry, Lucas Ferraz SEO): what SEO is, how Google indexes and ranks pages, with practical examples.
+- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (glossary entry, Lucas Ferraz SEO): what an SEO audit covers across technical, on-page and off-page, when to run one and how to read the report.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Polite internal link crawler: orphans, depth, generic anchors, nofollow and redirects.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Audit of sitemap lastmod accuracy: build-time dates, invalid or future values, live date mismatches.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists (307 items) for building and running websites, each item linked to primary documentation.
 
 ## Contributing
 
