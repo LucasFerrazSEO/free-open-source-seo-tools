@@ -18,8 +18,24 @@ to a paid SEO tool, this list tells you which open tool covers which job,
 and where the gaps are. None of the tools here replaces a paid suite as a
 whole. Each one covers one or a few tasks.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Curated list of free and open source SEO tools, organized by task |
+| Who it is for | People looking for a free or open source alternative to a paid SEO tool |
+| Problem it solves | Knowing which open tool covers which SEO task, and where the gaps are |
+| What it includes | Site crawl and technical audit, internal links, structured data validation, Search Console analysis, log file analysis, AI crawlers, Core Web Vitals |
+| Content language | English, with versions in Brazilian Portuguese and Spanish |
+| Related surfaces | Google Search Console |
+| Limitations | The list is curated, not exhaustive, and recent activity shows a project is alive, not that it fits your case |
+| License | CC BY 4.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Tasks at a glance](#tasks-at-a-glance)
 - [Site crawl and technical audit](#site-crawl-and-technical-audit)
 - [Internal links](#internal-links)

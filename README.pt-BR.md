@@ -20,8 +20,24 @@ aberta cobre qual trabalho, e onde ficam as lacunas. Nenhuma ferramenta
 daqui substitui uma suíte paga inteira. Cada uma cobre uma ou poucas
 tarefas.
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Lista curada de ferramentas de SEO gratuitas e de código aberto, organizada por tarefa |
+| Para quem é | Quem procura uma alternativa gratuita ou de código aberto a uma ferramenta de SEO paga |
+| Problema que resolve | Saber qual ferramenta aberta cobre cada tarefa de SEO e onde estão as lacunas |
+| O que inclui | Rastreamento e auditoria técnica, links internos, validação de dados estruturados, análise do Search Console, análise de logs, crawlers de IA, Core Web Vitals |
+| Idioma do conteúdo | Português do Brasil, com versões em inglês e espanhol |
+| Superfícies relacionadas | Google Search Console |
+| Limitações | A lista é curada, não exaustiva, e atividade recente mostra que o projeto está vivo, não que serve para o seu caso |
+| Licença | CC BY 4.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Tarefas em resumo](#tarefas-em-resumo)
 - [Rastreamento e auditoria técnica](#rastreamento-e-auditoria-técnica)
 - [Links internos](#links-internos)
