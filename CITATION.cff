@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: dataset
+title: "free-open-source-seo-tools"
+abstract: "Free and open source SEO tools by task (crawl, internal links, logs, sitemaps, structured data, Core Web Vitals, AI crawlers), each verified with license, last release and limits. Curated by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/free-open-source-seo-tools"
+url: "https://lucasferraz.com/blog/melhores-ferramentas-de-seo/"
+keywords:
+  - ai-search
+  - awesome-list
+  - core-web-vitals
+  - free-tools
+  - llms-txt
+  - open-source
+  - seo
+  - seo-audit
+  - seo-tools
+  - structured-data
+  - technical-seo
+  - web-crawler
