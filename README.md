@@ -11,6 +11,8 @@ that cover that task, their license (checked in the official repository),
 their form (command line, library, web app), the last release or commit
 we saw, and an honest note on what each option does not do.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The goal is simple: if you searched for a free or open source alternative
 to a paid SEO tool, this list tells you which open tool covers which job,
 and where the gaps are. None of the tools here replaces a paid suite as a

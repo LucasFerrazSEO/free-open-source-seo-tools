@@ -12,6 +12,8 @@ licença de cada uma (conferida no repositório oficial), a forma (linha de
 comando, biblioteca, aplicação web), o último release ou commit que vimos
 e uma observação honesta sobre o que cada opção não faz.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 O objetivo é simples: se você buscou uma alternativa grátis ou de código
 aberto a uma ferramenta paga de SEO, esta lista mostra qual ferramenta
 aberta cobre qual trabalho, e onde ficam as lacunas. Nenhuma ferramenta
