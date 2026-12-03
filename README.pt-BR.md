@@ -32,7 +32,7 @@ tarefas.
 | Superfícies relacionadas | Google Search Console |
 | Limitações | A lista é curada, não exaustiva, e atividade recente mostra que o projeto está vivo, não que serve para o seu caso |
 | Licença | CC BY 4.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário

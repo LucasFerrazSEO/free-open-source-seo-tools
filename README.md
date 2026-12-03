@@ -30,7 +30,7 @@ whole. Each one covers one or a few tasks.
 | Related surfaces | Google Search Console |
 | Limitations | The list is curated, not exhaustive, and recent activity shows a project is alive, not that it fits your case |
 | License | CC BY 4.0 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
