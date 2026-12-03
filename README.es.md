@@ -20,8 +20,24 @@ cubre qué trabajo y dónde están los vacíos. Ninguna de las herramientas de
 aquí reemplaza una suite de pago en su conjunto. Cada una cubre una o unas
 pocas tareas.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Lista curada de herramientas de SEO gratuitas y de código abierto, organizada por tarea |
+| Para quién es | Quienes buscan una alternativa gratuita o de código abierto a una herramienta de SEO de pago |
+| Problema que resuelve | Saber qué herramienta abierta cubre cada tarea de SEO y dónde están los vacíos |
+| Qué incluye | Rastreo y auditoría técnica, enlaces internos, validación de datos estructurados, análisis de Search Console, análisis de logs, crawlers de IA, Core Web Vitals |
+| Idioma del contenido | Español, con versiones en inglés y portugués de Brasil |
+| Superficies relacionadas | Google Search Console |
+| Limitaciones | La lista es curada, no exhaustiva, y la actividad reciente muestra que el proyecto está vivo, no que sirva para tu caso |
+| Licencia | CC BY 4.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Tareas de un vistazo](#tareas-de-un-vistazo)
 - [Rastreo del sitio y auditoría técnica](#rastreo-del-sitio-y-auditoría-técnica)
 - [Enlaces internos](#enlaces-internos)
