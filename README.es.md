@@ -12,7 +12,7 @@ licencia (verificada en el repositorio oficial), su forma (línea de
 comandos, biblioteca, aplicación web), la última versión o commit que vimos
 y una nota honesta sobre lo que cada opción no hace.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 El objetivo es simple: si buscó una alternativa gratuita o de código abierto
 a una herramienta de SEO de pago, esta lista le dice qué herramienta abierta
@@ -32,7 +32,7 @@ pocas tareas.
 | Superficies relacionadas | Google Search Console |
 | Limitaciones | La lista es curada, no exhaustiva, y la actividad reciente muestra que el proyecto está vivo, no que sirva para tu caso |
 | Licencia | CC BY 4.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -422,11 +422,9 @@ es una licencia OSI pura).
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [Ferramentas de SEO e o preço das melhores em 2026](https://lucasferraz.com/blog/melhores-ferramentas-de-seo/) (artículo en lucasferraz.com): herramientas de SEO por función, qué cubre la versión gratuita y el precio de entrada leído en la página oficial.
-- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (entrada del glosario de Lucas Ferraz SEO): qué es el SEO, cómo Google indexa y clasifica las páginas, con ejemplos prácticos.
-- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (entrada del glosario de Lucas Ferraz SEO): qué analiza una auditoría de SEO en los pilares técnico, on-page y off-page, cuándo hacerla y cómo leer el informe.
 
 ## Repositorios relacionados
 

@@ -11,7 +11,7 @@ that cover that task, their license (checked in the official repository),
 their form (command line, library, web app), the last release or commit
 we saw, and an honest note on what each option does not do.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The goal is simple: if you searched for a free or open source alternative
 to a paid SEO tool, this list tells you which open tool covers which job,
@@ -30,7 +30,7 @@ whole. Each one covers one or a few tasks.
 | Related surfaces | Google Search Console |
 | Limitations | The list is curated, not exhaustive, and recent activity shows a project is alive, not that it fits your case |
 | License | CC BY 4.0 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -403,11 +403,9 @@ with an added attribution clause, so not a plain OSI license).
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [Ferramentas de SEO e o preço das melhores em 2026](https://lucasferraz.com/blog/melhores-ferramentas-de-seo/) (article on lucasferraz.com): SEO tools by function, what the free version covers and the entry price read on each official page.
-- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (glossary entry, Lucas Ferraz SEO): what SEO is, how Google indexes and ranks pages, with practical examples.
-- [O que é auditoria de SEO?](https://lucasferrazseo.com/glossario/auditoria-de-seo/) (glossary entry, Lucas Ferraz SEO): what an SEO audit covers across technical, on-page and off-page, when to run one and how to read the report.
 
 ## Related repositories
 
